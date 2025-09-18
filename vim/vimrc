@@ -3,8 +3,11 @@
 "  junction C:\Users\X\vimfiles C:\Users\X\.config\vim\
 "  mklink /J vimfiles           .config\vim
 
-:set nocompatible
 :set clipboard=
 
-:set runtimepath+=~/.config/nvim
+if empty($XDG_CONFIG_HOME)
+  :set runtimepath+=~/.config/nvim
+else
+  let &runtimepath .= ',' . expand('$XDG_CONFIG_HOME') . '/nvim'
+endif
 :runtime init.vim
