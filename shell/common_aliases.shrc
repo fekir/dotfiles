@@ -1,13 +1,13 @@
 #!/bin/sh
 
 # ls
-alias ls='ls --color=auto'
-define_alias_ifndef 'll'  'ls --color=auto -lh'
-define_alias_ifndef 'la'  'ls --color=auto -A'
-define_alias_ifndef 'l.'  'ls --color=auto -Ad .*'
-define_alias_ifndef 'll.' 'ls --color=auto -lhAd .*'
-define_alias_ifndef 'l'   'ls --color=auto'
-define_alias_ifndef 'lsd' 'ls --color=auto --group-directories-first'
+alias ls='ls --color=auto -v'
+define_alias_ifndef 'll'  'ls --color=auto -lhv'
+define_alias_ifndef 'la'  'ls --color=auto -Av'
+define_alias_ifndef 'l.'  'ls --color=auto -Adv .*'
+define_alias_ifndef 'll.' 'ls --color=auto -lhAdv .*'
+define_alias_ifndef 'l'   'ls --color=auto -v'
+define_alias_ifndef 'lsd' 'ls --color=auto --group-directories-first -v'
 
 define_alias_ifndef 'e' "$HOME/bin/nvim.appimage" "$HOME/bin/nvim.appimage"
 define_alias_ifndef 'e' 'editor' 'editor'
