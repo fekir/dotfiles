@@ -30,9 +30,6 @@ alias cp='cp --interactive'
 #export GREP_OPTIONS='--color=auto' # deprecated --> alternatives without using alias???
 grep --color --help >/dev/null 2>/dev/null && alias grep='grep --color=auto'
 
-# nano, add "set linenumbers" in .nanorc for better line numbers support
-define_alias_opt 'nano' 'nano' 'nano -c'
-
 # mc when quitting, exit in mc CWD
 if command -v mc > /dev/null 2>&1 ; then :;
   if [ -f /usr/lib/mc/mc-wrapper.sh ]; then

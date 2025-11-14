@@ -1,0 +1,10 @@
+set mouse
+
+set positionlog
+
+set softwrap
+set atblanks
+
+set autoindent
+
+set linenumbers
