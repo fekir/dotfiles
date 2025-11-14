@@ -19,7 +19,8 @@ swap() {
 }
 
 mkcd () {
-    mkdir -p -- "$1" && cd -P -- "$1";
+  if [ "${1#-}" != "$1" ]; then :;1="./-"; fi;
+  mkdir -p -- "$1" && cd -- "$1";
 }
 
 # defines an alias if it does not already exist
