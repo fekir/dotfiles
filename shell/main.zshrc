@@ -62,8 +62,7 @@ source_opt_file /usr/share/doc/fzf/examples/completion.zsh
 source_opt_file /etc/profile.d/fzf.zsh
 source_opt_file /etc/profile.d/fzf-completion.zsh
 
-sysname=$(uname -s)
-if [ "${sysname:0:9}" = "CYGWIN_NT" ] || [ "${sysname:0:10}" = "MINGW32_NT" ] || [ "${sysname:0:10}" = "MINGW64_NT" ] || [ "${sysname:0:7}" = "MSYS_NT" ]; then :;
+if [ "$OS" = "Windows_NT" ]; then :;
   source_opt_file "${0:h}/windows.shrc"
 fi
 

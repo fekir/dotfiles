@@ -28,8 +28,7 @@ source_opt_file "${BASH_SOURCE[0]%/*}/shell.local/temp.bashrc"
 source_opt_file "${BASH_SOURCE[0]%/*}/theme.bashrc"
 source_opt_file "/usr/share/doc/fzf/examples/key-bindings.bash"
 
-sysname=$(uname -s)
-if [ "${sysname:0:9}" == "CYGWIN_NT" ] || [ "${sysname:0:10}" == "MINGW32_NT" ] || [ "${sysname:0:10}" == "MINGW64_NT" ] || [ "${sysname:0:7}" == "MSYS_NT" ]; then :;
+if [ "$OS" == "Windows_NT" ]; then :;
   source_opt_file "${BASH_SOURCE[0]%/*}/windows.shrc"
 fi
 
