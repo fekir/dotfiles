@@ -17,7 +17,7 @@
 	"editor.wordWrap": "on",
 
 	"explorer.copyRelativePathSeparator": "/",
-	"extensions.autoUpdate": false,
+	"extensions.autoUpdate": "off",
 
 	"git.confirmSync": false,
 

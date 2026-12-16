@@ -9,11 +9,6 @@ define_alias_ifndef 'll.' 'ls --color=auto -lhAdv .*'
 define_alias_ifndef 'l'   'ls --color=auto -v'
 define_alias_ifndef 'lsd' 'ls --color=auto --group-directories-first -v'
 
-define_alias_ifndef 'e' "$HOME/bin/nvim.appimage" "$HOME/bin/nvim.appimage"
-define_alias_ifndef 'e' 'editor' 'editor'
-define_alias_ifndef 'e' 'nvim' 'nvim'
-define_alias_ifndef 'e' 'vim' 'vim'
-
 define_alias_ifndef 'tigref' 'git reflog --pretty=raw | tig --pretty=raw' 'tig'
 define_alias_ifndef 'ncdu-annex' 'ncdu --color=dark -x --follow-symlinks --exclude=".git"' 'ncdu'
 
